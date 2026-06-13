@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: tender-hugle-9e380ef246-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: tender-hugle-9e380ef246
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
